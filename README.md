@@ -75,9 +75,9 @@ Only the CPU alarm was load-tested.
 
 ## Screenshots
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
-![Alarm email](images/alarm-email.png)
+![Alarm email](alarm-email.png)
 
 ## Troubleshooting notes
 
